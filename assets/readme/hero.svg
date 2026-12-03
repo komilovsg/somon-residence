@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Сомон Резиденс</title>
+  <desc id="desc">Кино-лендинг жилого комплекса: облёт дома по скроллу, выбор этажа на фасаде и квартира до и после ремонта. Справа схема фасада из десяти этажей, подсвечен шестой этаж.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E1522"/><stop offset="0.7" stop-color="#1A2436"/><stop offset="1" stop-color="#2A2A33"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="380" rx="26" fill="url(#sky)"/>
+  <path d="M600 300 L680 222 L735 258 L812 186 L890 246 L960 200 L1040 262 L1100 230 L1160 280 L1160 300 Z" fill="#232E42"/>
+  <path d="M600 300 L700 262 L780 280 L870 250 L980 284 L1080 258 L1160 290 L1160 300 Z" fill="#1C2535"/>
+  <rect x="600" y="324" width="560" height="2" fill="#3A4558"/>
+  <rect x="730" y="64" width="320" height="10" rx="3" fill="#D9D2C6"/>
+  <text x="890.0" y="58" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="13" letter-spacing="2" fill="#CFC7BA">SOMON RESIDENCE</text>
+  <rect x="740" y="74" width="300" height="25" fill="#3B4253"/>
+  <rect x="740" y="96" width="300" height="3" fill="#C9C1B4"/>
+  <rect x="752" y="79" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="784" y="79" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="816" y="79" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="848" y="79" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="880" y="79" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="912" y="79" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="944" y="79" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="976" y="79" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="1008" y="79" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="740" y="99" width="300" height="25" fill="#3B4253"/>
+  <rect x="740" y="121" width="300" height="3" fill="#C9C1B4"/>
+  <rect x="752" y="104" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="784" y="104" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="816" y="104" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="848" y="104" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="880" y="104" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="912" y="104" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="944" y="104" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="976" y="104" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="1008" y="104" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="740" y="124" width="300" height="25" fill="#3B4253"/>
+  <rect x="740" y="146" width="300" height="3" fill="#C9C1B4"/>
+  <rect x="752" y="129" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="784" y="129" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="816" y="129" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="848" y="129" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="880" y="129" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="912" y="129" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="944" y="129" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="976" y="129" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="1008" y="129" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="740" y="149" width="300" height="25" fill="#3B4253"/>
+  <rect x="740" y="171" width="300" height="3" fill="#C9C1B4"/>
+  <rect x="752" y="154" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="784" y="154" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="816" y="154" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="848" y="154" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="880" y="154" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="912" y="154" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="944" y="154" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="976" y="154" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="1008" y="154" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="740" y="174" width="300" height="25" fill="#3B4253"/>
+  <rect x="740" y="196" width="300" height="3" fill="#C9C1B4"/>
+  <rect x="752" y="179" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="784" y="179" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="816" y="179" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="848" y="179" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="880" y="179" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="912" y="179" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="944" y="179" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="976" y="179" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="1008" y="179" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="740" y="199" width="300" height="25" fill="#3B4253"/>
+  <rect x="740" y="221" width="300" height="3" fill="#C9C1B4"/>
+  <rect x="752" y="204" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="784" y="204" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="816" y="204" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="848" y="204" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="880" y="204" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="912" y="204" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="944" y="204" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="976" y="204" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="1008" y="204" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="740" y="224" width="300" height="25" fill="#3B4253"/>
+  <rect x="740" y="246" width="300" height="3" fill="#C9C1B4"/>
+  <rect x="752" y="229" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="784" y="229" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="816" y="229" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="848" y="229" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="880" y="229" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="912" y="229" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="944" y="229" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="976" y="229" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="1008" y="229" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="740" y="249" width="300" height="25" fill="#3B4253"/>
+  <rect x="740" y="271" width="300" height="3" fill="#C9C1B4"/>
+  <rect x="752" y="254" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="784" y="254" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="816" y="254" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="848" y="254" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="880" y="254" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="912" y="254" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="944" y="254" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="976" y="254" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="1008" y="254" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="740" y="274" width="300" height="25" fill="#3B4253"/>
+  <rect x="740" y="296" width="300" height="3" fill="#C9C1B4"/>
+  <rect x="752" y="279" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="784" y="279" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="816" y="279" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="848" y="279" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="880" y="279" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="912" y="279" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="944" y="279" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="976" y="279" width="20" height="14" rx="1.5" fill="#56607A"/>
+  <rect x="1008" y="279" width="20" height="14" rx="1.5" fill="#F2B66D"/>
+  <rect x="740" y="299" width="300" height="25" fill="#3B4253"/>
+  <rect x="740" y="321" width="300" height="3" fill="#C9C1B4"/>
+  <rect x="850" y="304" width="80" height="16" fill="#E8B46A"/>
+  <rect x="737" y="173" width="306" height="27" fill="#F2B66D" fill-opacity="0.28" stroke="#F7D29C" stroke-width="2.5"/>
+  <path d="M1046 186.5 H1064" stroke="#F7D29C" stroke-width="2"/>
+  <text x="1070" y="193.5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="20" font-weight="600" fill="#F7D29C">Этаж 6</text>
+  <g id="title-block" transform="translate(64 0)">
+    <text x="0" y="96" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" letter-spacing="2" fill="#F2B66D">КИНО-ЛЕНДИНГ ЖК · ПРИМЕР ДЛЯ УРОКА</text>
+    <text x="0" y="168" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,sans-serif" font-size="62" font-weight="700" fill="#F3EDE4">Сомон Резиденс</text>
+    <text x="0" y="216" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,sans-serif" font-size="24" fill="#B9C0CC">Облёт дома по скроллу, выбор этажа</text>
+    <text x="0" y="248" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,PingFang SC,sans-serif" font-size="24" fill="#B9C0CC">на фасаде, квартира до и после ремонта</text>
+    <text x="0" y="310" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="18" fill="#7E889A">Next.js · GSAP ScrollTrigger · Tailwind CSS</text>
+  </g>
+</svg>
